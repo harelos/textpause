@@ -1,0 +1,29 @@
+{
+  "name": "Textpause — Don't send it yet",
+  "short_name": "Textpause",
+  "description": "Unlimited saved reasons, per-contact cooldowns, and a streak of texts you didn’t send.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121218",
+  "theme_color": "#121218",
+  "categories": [
+    "productivity",
+    "finance",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
